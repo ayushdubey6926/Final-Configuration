@@ -1,0 +1,1 @@
+import{i as r,I as s}from"./index-CYbr1d0J.js";function t(t,e){if(!r(t,{strict:!1}))throw new s({address:t});if(!r(e,{strict:!1}))throw new s({address:e});return t.toLowerCase()===e.toLowerCase()}export{t as i};
